@@ -56,6 +56,7 @@ developer mentoring.
 
 | Project | Engineering focus | Links |
 | --- | --- | --- |
+| **Jyotish Vishwakosh** | Freelance client project: astrology web platform and Android app | [Live site](https://jyotishvishwakosh.com/) |
 | **Chatify** | User, mail, and chat services; passwordless OTP; RabbitMQ; Redis; Socket.IO; MongoDB; Cloudinary | [Repository](https://github.com/iamsaurabhp/Chatify) |
 | **GTA VI Landing Page** | Scroll-triggered GSAP timelines, pinned scenes, synchronized video, responsive React UI | [Repository](https://github.com/iamsaurabhp/gta_vi_landing) · [Live demo](https://iamsaurabhp.github.io/gta_vi_landing/) |
 | **Portfolio** | Semantic HTML, responsive CSS, bilingual content, themes, accessible navigation, downloadable resume | [Repository](https://github.com/iamsaurabhp/iamsaurabhp.github.io) · [Live site](https://iamsaurabhp.github.io/) |
